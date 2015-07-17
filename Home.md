@@ -1,4 +1,5 @@
 详细思路请参阅： [key-value 多线程服务器的Linux C++实现](http://blog.csdn.net/quzhongxin/article/details/46927785)
+
 设计一个基于Socket或基于HTTP的服务器，服务内容是提供一种简单的key/value映射关系的管 理与查询
 下面的所有操作都是通过结构体Node来传递的： 
     struct Node {
